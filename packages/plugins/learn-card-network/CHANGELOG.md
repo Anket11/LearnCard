@@ -1,5 +1,16 @@
 # learn-card-core
 
+## 2.10.11
+
+### Patch Changes
+
+-   [#1089](https://github.com/learningeconomy/LearnCard/pull/1089) [`2e9ca79c1e8fb375ca0cc5f3cba0afcdd40d8915`](https://github.com/learningeconomy/LearnCard/commit/2e9ca79c1e8fb375ca0cc5f3cba0afcdd40d8915) Thanks [@smurflo2](https://github.com/smurflo2)! - Add My Skills Profile (version 1) to AI Pathways
+
+-   Updated dependencies []:
+    -   @learncard/network-brain-client@2.5.23
+    -   @learncard/core@9.4.11
+    -   @learncard/helpers@1.2.11
+
 ## 2.10.10
 
 ### Patch Changes

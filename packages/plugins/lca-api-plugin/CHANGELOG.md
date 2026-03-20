@@ -1,5 +1,16 @@
 # lca-api-plugin
 
+## 1.2.1
+
+### Patch Changes
+
+-   Updated dependencies [[`c83e3de987c11a6d95deec31c1fdb2401a990db2`](https://github.com/learningeconomy/LearnCard/commit/c83e3de987c11a6d95deec31c1fdb2401a990db2)]:
+    -   @learncard/types@5.13.1
+    -   @learncard/lca-api-client@1.2.0
+    -   @learncard/core@9.4.11
+    -   @learncard/init@2.3.9
+    -   @learncard/didkit-plugin@1.8.1
+
 ## 1.2.0
 
 ### Minor Changes
